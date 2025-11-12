@@ -1,0 +1,232 @@
+body {
+    height: 100vh;
+    width: 98%;
+    margin: 0%;
+    padding: 0%;
+}
+
+.main {
+    width: 100%;
+    height: 650px;
+    display: flex;
+}
+
+.leftmain {
+    width: 50%;
+    height: 650px;
+    text-align: center;
+}
+
+.logo {
+    height: 175px;
+    margin-top: 140px;
+    margin-left: 25px;
+}
+
+.leftmain h1 {
+    margin-top: -2%;
+    margin-left: 100px;
+    font-family: 'ROBOTO', sans-serif;
+}
+
+.leftmain p {
+    font-size: 28px;
+    margin-top: -1.5%;
+    margin-left: 75px;
+    color: rgb(111, 112, 112);
+    font-family: 'ROBOTO', sans-serif;
+}
+
+.pics {
+    display: flex;
+    padding: 20px;
+}
+.a {
+    height: 90px;
+    transition: transform 0.4s ease;
+}
+.a:hover{
+    transform: scale(1.1);
+}
+
+.b {
+    height: 90px;
+    margin-left: 10px;
+    transition: transform 0.4s ease;
+}
+.b:hover{
+    transform: scale(1.1);
+}
+
+.rightmain {
+    width: 50%;
+    height: 650px;
+    display: flex;
+}
+
+.topscreen {
+    text-align: center;
+    height: 600px;
+    margin-top: 70px;
+    margin-left: -3.5%;
+    transition: transform 0.4s ease;
+}
+.topscreen:hover{
+    transform: scale(1.1);
+}
+
+.sub {
+    height: 1350px;
+    width: 100%;
+    display: flex;
+}
+
+.leftsub {
+    height: 1350px;
+    width: 50%;
+    text-align: center;
+}
+
+.secscreen {
+    height: 700px;
+    transition: transform 0.4s ease;
+}
+.secscreen:hover{
+    transform: scale(1.1);
+}
+.heading {
+    font-size: 35px;
+    margin-top: 150px;
+    margin-left: 120px;
+    margin-bottom: 18px;
+    font-family: 'ROBOTO', sans-serif;
+
+}
+
+.leftsub p {
+    font-size: 38px;
+    margin-top: 0;
+    margin-left: 140px;
+    color: rgb(111, 112, 112);
+    font-family: 'ROBOTO', sans-serif;
+}
+
+.rightsub {
+    height: 1350px;
+    width: 50%;
+}
+
+.rightsub h1 {
+    margin-top: 100px;
+    margin-right: 90px;
+    font-size: 40px;
+    text-align: center;
+    font-family: 'ROBOTO', sans-serif;
+}
+
+.rightsub p {
+    font-size: 36px;
+    text-align: center;
+    color: rgb(111, 112, 112);
+    margin-right: 95px;
+    margin-top: 70px;
+    font-family: 'ROBOTO', sans-serif;
+    font-weight: 20;
+}
+
+.thhh {
+    height: 650px;
+    margin-bottom: 0;
+    margin-top: 270px;
+    transition: transform 0.4s ease;
+}
+.thhh:hover{
+    transform: scale(1.1);
+}
+.container3 {
+    height: 800px;
+    width: 100%;
+    display: flex;
+}
+
+.container3left {
+    height: 800px;
+    width: 50%;
+
+}
+
+.container3left img {
+    height: 850px;
+    margin-left: 5%;
+    margin-top: -50px;
+    transition: transform 0.4s ease;
+}
+.container3left img:hover{
+    transform: scale(1.1);
+}
+.container3right {
+    height: 800px;
+    width: 50%;
+}
+
+.container3right img {
+    height: 90px;
+    margin-left: -19%;
+    margin-top: 12%;
+}
+
+.container3right h1 {
+    text-align: center;
+    font-size: 35px;
+    margin-top: 10%;
+    margin-left: -40%;
+    font-family: 'ROBOTO', sans-serif;
+
+}
+
+.container3right p {
+    font-size: 35px;
+    text-align: center;
+    margin-left: -40%;
+    color: rgb(111, 112, 112);
+    font-family: 'ROBOTO', sans-serif;
+}
+.con4{
+    height: 500px;
+    width: 100%;
+    text-align: center;
+}
+.download{
+    font-size: 34px;
+    color: #334;
+    font-family: 'ROBOTO', sans-serif;
+}
+.pic{
+    gap: 200px;
+}
+.store{
+    height: 95px;
+    padding-right: 15px;
+    transition: transform 0.4s ease;   
+}
+.store:hover{
+    transform: scale(1.1);
+}
+.play{
+height: 95px;
+transition: transform 0.4s ease;
+}
+.play:hover{
+    transform: scale(1.1);
+}
+.question{
+    font-size: 27px;
+    font-family: 'ROBOTO', sans-serif;
+color: #333
+}
+.question a{
+    text-decoration: none;
+}
+.pre{
+height: 140px;
+}
